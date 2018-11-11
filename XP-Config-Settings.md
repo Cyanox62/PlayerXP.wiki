@@ -11,24 +11,28 @@ Any configs for the tutorial class were added by specific request, I know most p
 * dclass_scientist_kill- (default: 50)
 * dclass_mtf_kill - (default: 100)
 * dclass_scp_kill - (default: 200)
+* dclass_tutorial_kill - (default: 100)
 * dclass_escape - (default: 100)
 
 ## Scientist experience values:
 * scientist_dclass_kill - (default: 50)
 * scientist_chaos_kill - (default: 100)
 * scientist_scp_kill - (default: 200)
+* scientist_tutorial_kill - (default: 100)
 * scientist_escape - (default: 100)
 
 ## Nine Tailed Fox experience values:
 * mtf_dclass_kill - (default: 25)
 * mtf_chaos_kill - (default: 50)
 * mtf_scp_kill - (default: 100)
+* mtf_tutorial_kill - (default: 50)
 * mtf_scientist_escape - (default: 25)
 
 ## Chaos Insurgency experience values:
 * chaos_scientist_kill - (default: 25)
 * chaos_mtf_kill - (default: 50)
 * chaos_scp_kill - (default: 75)
+* chaos_tutorial_kill - (default: 50)
 * chaos_dclass_escape - (default: 25)
 
 ## Tutorial experience values:
