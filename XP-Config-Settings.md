@@ -1,0 +1,39 @@
+XP will be given to players at these rates:
+
+all_round_win - (default: 200) All players alive at the end of the round.
+scp_kill_player - (default: 25) XP given to an SCP when they kill a player
+
+Class-D experience values:
+dclass_scientist_kill - (default: 50)
+dclass_mtf_kill - (default: 100)
+dclass_scp_kill - (default: 200)
+dclass_escape - (default: 100)
+
+Scientist experience values:
+scientist_dclass_kill - (default: 50)
+scientist_chaos_kill - (default: 100)
+scientist_scp_kill - (default: 200)
+scientist_escape - (default: 100)
+
+Nine Tailed Fox experience values:
+mtf_dclass_kill - (default: 25)
+mtf_chaos_kill - (default: 50)
+mtf_scp_kill - (default: 100)
+mtf_scientist_escape - (default: 25)
+
+Chaos Insurgency experience values:
+chaos_scientist_kill - (default: 25)
+chaos_mtf_kill - (default: 50)
+chaos_scp_kill - (default: 75)
+chaos_dclass_escape - (default: 25)
+
+Tutorial experience values: (These config options exist because of a specific request from someone)
+tutorial_dclass_kill - (default: 25)
+tutorial_scientist_kill - (default: 25)
+tutorial_mtf_kill - (default: 50)
+tutorial_chaos_kill - (default: 50)
+tutorial_scp_kills_player - (default: 10) // Tutorials will gain this much XP when any SCP kills a player
+
+scp106_pocket_death - (default: 50) // A player dying in 106's pocket dimension
+
+scp049_zombie_created - (default: 25)
