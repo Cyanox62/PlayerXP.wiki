@@ -34,13 +34,13 @@
 * tutorial_scientist_kill - (default: 25)
 * tutorial_mtf_kill - (default: 50)
 * tutorial_chaos_kill - (default: 50)
-* tutorial_scp_kills_player - (default: 10) | Tutorials will gain this much XP when any SCP kills a player
+* tutorial_scp_kills_player - (default: 10) | Tutorials will gain this much XP when any SCP kills a player.
 
 ## All SCP experience values:
 * scp_kill_player - (default: 25)
 
 ## SCP-106 experience values:
-* scp106_pocket_death - (default: 50) | A player dying in 106's pocket dimension
+* scp106_pocket_death - (default: 50) | A player dying in 106's pocket dimension.
 
 ## SCP-049 experience values:
 * scp049_zombie_created - (default: 25)
