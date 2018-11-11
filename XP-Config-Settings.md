@@ -1,4 +1,6 @@
-**XP will be given to players at these rates:**
+Any configs for the tutorial class were added by specific request, I know most people won't use them.
+
+# XP will be given to players at these rates:
 
 * xp_scale - (detault: 1.0) | This option will scale all xp values.
 
@@ -29,7 +31,7 @@
 * chaos_scp_kill - (default: 75)
 * chaos_dclass_escape - (default: 25)
 
-## Tutorial experience values: (These config options exist because of a specific request)
+## Tutorial experience values:
 * tutorial_dclass_kill - (default: 25)
 * tutorial_scientist_kill - (default: 25)
 * tutorial_mtf_kill - (default: 50)
