@@ -1,5 +1,7 @@
 **XP will be given to players at these rates:**
 
+* xp_scale - (detault: 1.0) | This option will scale all xp values.
+
 ## Misc experience values:
 * all_round_win - (default: 200) | All players alive at the end of the round.
 
