@@ -9,7 +9,7 @@ Any configs for the tutorial class were added by specific request, I know most p
 * xp_team_kill_punishment - (default: 200) | Players will **lose** this amount of xp whenever they teamkill.
 
 ## Class-D experience values:
-* xp_dclass_scientist_kill- (default: 50)
+* xp_dclass_scientist_kill - (default: 50)
 * xp_dclass_mtf_kill - (default: 100)
 * xp_dclass_scp_kill - (default: 200)
 * xp_dclass_tutorial_kill - (default: 100)
