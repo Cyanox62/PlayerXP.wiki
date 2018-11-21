@@ -1,4 +1,4 @@
-Any configs for the tutorial class were added by specific request, I know most people won't use them.
+Any configs for the tutorial class were added by specific request, I know most people won't use them. Any option can be disabled by setting it to 0.
 
 # XP will be given to players at these rates:
 
@@ -6,6 +6,7 @@ Any configs for the tutorial class were added by specific request, I know most p
 
 ## Misc experience values:
 * xp_all_round_win - (default: 200) | All players alive at the end of the round.
+* xp_team_kill_punishment - (default: 200) | Players will **lose** this amount of xp whenever they teamkill.
 
 ## Class-D experience values:
 * xp_dclass_scientist_kill- (default: 50)
