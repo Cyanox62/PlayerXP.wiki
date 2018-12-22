@@ -51,3 +51,6 @@ Any configs for the tutorial class were added by specific request, I know most p
 
 ## SCP-049 experience values:
 * xp_scp049_zombie_created - (default: 25)
+
+## SCP-079 experience values:
+* xp_scp079_player_killed - (default: 25) | How much xp SCP-079 gains after another SCP gets a kill for assisting.
